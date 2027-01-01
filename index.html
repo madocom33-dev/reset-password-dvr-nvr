@@ -2,97 +2,343 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Reset Password DVR / NVR — فك باسورد كاميرات المراقبة</title>
-<meta name="description" content="خدمة فك باسورد كاميرات المراقبة DVR / NVR — دعم فني وعضويات.">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Segoe UI',Tahoma,sans-serif;background:#0d1117;color:#e6edf3;line-height:1.8}
-a{color:#58a6ff;text-decoration:none}
-header{background:#161b22;border-bottom:1px solid #30363d;padding:18px 24px;position:sticky;top:0;z-index:9}
-.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
-.brand{font-size:20px;font-weight:700}
-.brand span{color:#58a6ff}
-.tag{color:#8b949e;font-size:13px;margin-top:2px}
-nav{margin-top:12px;display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
-nav a.active{color:#e6edf3;border-bottom:2px solid #58a6ff;padding-bottom:2px}
-section{padding:42px 0;border-bottom:1px solid #21262d}
-h1{font-size:30px;margin-bottom:14px}
-h2{font-size:22px;margin-bottom:16px;color:#e6edf3}
-p{color:#b1bac4;margin-bottom:14px}
-.hero{background:linear-gradient(160deg,#0d1117,#161b22 60%,#101820)}
-.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
-.btn{display:inline-block;padding:12px 24px;border-radius:8px;font-weight:600}
-.btn.p{background:#238636;color:#fff}
-.btn.s{background:#21262d;border:1px solid #30363d;color:#e6edf3}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:20px}
-.card h3{font-size:17px;margin-bottom:8px;color:#7ee787}
-.card p{font-size:14px;margin:0}
-form{max-width:420px;background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px}
-label{display:block;font-size:14px;color:#8b949e;margin:14px 0 6px}
-input{width:100%;padding:11px 12px;border-radius:6px;border:1px solid #30363d;background:#0d1117;color:#e6edf3;font-size:15px}
-input:focus{outline:none;border-color:#58a6ff}
-button{width:100%;margin-top:20px;padding:12px;border:0;border-radius:6px;background:#238636;color:#fff;font-size:16px;font-weight:600;cursor:pointer}
-.note{font-size:13px;color:#8b949e;margin-top:16px}
-.list{list-style:none;color:#b1bac4}
-.list li{padding:8px 0;border-bottom:1px dashed #21262d}
-.phones{font-size:20px;font-weight:700;color:#7ee787;direction:ltr;display:inline-block}
-footer{padding:30px 0;text-align:center;color:#8b949e;font-size:14px}
-.tagline{background:#0d2b1e;border:1px solid #2ea043;border-radius:8px;padding:12px 16px;color:#7ee787;font-size:14px;margin:18px 0}
-</style>
+<meta name="theme-color" content="#d7eae4">
+<meta name="description" content="دليل فك باسورد كاميرات المراقبة لجميع الماركات (داهوا، هيكفيجن، يونيفيو، TVT وغيرها)، ومكتبة ملفات Flash Dump، ومنتدى فني للدعم. الدعم الفني: م/ محمود درويش · م/ صابر فتحي.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reset Password DVR / NVR">
+<meta property="og:title" content="Reset Password DVR / NVR — فك باسورد كاميرات المراقبة">
+<meta property="og:description" content="دليل فك باسورد كل ماركات الكاميرات والمسجلات، مكتبة ملفات Flash Dump، ودعم فني مباشر.">
+<meta property="og:image" content="assets/hero.jpg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="brand">Reset Password <span>DVR / NVR</span></div>
-    <div class="tag">فك باسورد كاميرات المراقبة — دعم فني متخصص</div>
-    <nav>
-      <a href="index.html">الرئيسية</a>
-      <a href="members.html" class="active">دخول الأعضاء</a>
-      <a href="contact.html">تواصل معنا</a>
+
+<header class="site-header">
+  <div class="container header-row">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#05090D"/><rect x="14" y="14" width="36" height="36" rx="6" fill="none" stroke="#2BE3B4" stroke-width="2.4"/><g stroke="#2BE3B4" stroke-width="2.4" stroke-linecap="round"><path d="M22 14v-5M32 14v-5M42 14v-5M22 55v-5M32 55v-5M42 55v-5M14 22h-5M14 32h-5M14 42h-5M55 22h-5M55 32h-5M55 42h-5"/></g><circle cx="32" cy="28" r="5.2" fill="none" stroke="#FFB020" stroke-width="2.6"/><path d="M32 33.5V42" stroke="#FFB020" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <span><b>Reset Password DVR / NVR</b><small>فك باسورد كاميرات المراقبة</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html" aria-current="page">الرئيسية</a>
+      <a href="brands.html">الماركات</a>
+      <a href="services.html">الخدمات</a>
+      <a href="library.html">المكتبة</a>
+      <a href="contact.html">تواصل</a>
     </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary" href="https://wa.me/201065280600">كلّم الدعم</a>
+      <button class="burger" id="burger" aria-label="القائمة"><span></span></button>
+    </div>
   </div>
 </header>
 
-<section class="hero">
-  <div class="wrap">
-    <h1>فك باسورد كاميرات المراقبة DVR / NVR</h1>
-    <p>Recover the access password of your DVR or NVR recorder and restore control of your own cameras.</p>
-    <div class="tagline">الخدمة مخصّصة لأجهزة تملكها أو تديرها — الدعم الفني متاح طوال أيام العمل.</div>
-    <div class="btns">
-      <a class="btn p" href="members.html">دخول الأعضاء</a>
-      <a class="btn s" href="contact.html">اطلب العضوية</a>
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">دعم فني لأجهزة الكاميرات والمسجلات</div>
+          <h1>دعم فني متكامل <span class="hl">لفك باسورد</span> جميع أنواع أجهزة الكاميرات</h1>
+          <p class="lead">
+            لكل الماركات على واتساب، مكتبة ملفات Flash Dump للتحميل والرفع، ومنتدى دعم فني بيجاوب على مشاكلك.
+            الموقع بإدارة فريق الدعم الفني: م/ محمود درويش و م/ صابر فتحي.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/201065280600">اطلب فك باسورد على واتساب</a>
+            <a class="btn btn-outline" href="brands.html">اختار ماركة جهازك</a>
+          </div>
+          <div class="chips">
+            <span class="chip">داهوا</span>
+            <span class="chip">هيكفيجن</span>
+            <span class="chip">يونيفيو</span>
+            <span class="chip">TVT</span>
+            <span class="chip">ميكروتك</span>
+            <span class="chip">+ ماركات أخرى</span>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero.jpg" alt="أنظمة كاميرات مراقبة" width="1360" height="768" fetchpriority="high">
+          <div class="hero-badge">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#177a4a" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
+            الحفاظ على التسجيلات الموجودة على القرص
+          </div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>20+</b><span>ماركة مدعومة</span></div>
+        <div class="stat"><b>Flash</b><span>ملفات للموديلات</span></div>
+        <div class="stat"><b>2</b><span>مهندس دعم</span></div>
+        <div class="stat"><b>يوميًا</b><span>رد على الاستفسارات</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft" id="brands">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">دعم كل الماركات</div>
+        <h2>اختار ماركة جهازك واضغط عليها</h2>
+        <p>وهتوصل على طول لطرق فك الباسورد والخطوات الصح لكل ماركة، وتواصل مع فريق الدعم على واتساب أو من المنتدى.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card card--brand">
+          <h3>داهوا <span class="abbr">Dahua</span></h3>
+          <div class="steps">
+            <div class="step"><i>1</i><span>زر <b>Reset</b> داخل المسجّل: اضغطه 5 ثواني والجهاز شغّال، وبعد إعادة التشغيل جرّب الدخول بدون باسورد.</span></div>
+            <div class="step"><i>2</i><span>شاشة استعادة الباسورد على شاشة الدخول المحلية: بتطلع كود أو سؤال أمان حسب نسخة الفيرموير.</span></div>
+            <div class="step"><i>3</i><span>الحل الأخير: تفريغ وكتابة ملف <b>Flash</b> داخلي بنفس موديل الجهاز.</span></div>
+          </div>
+          <div class="card-foot"><a class="btn btn-outline" href="brands.html#dahua">تفاصيل داهوا</a></div>
+        </article>
+
+        <article class="card card--brand">
+          <h3>هيكفيجن <span class="abbr">Hikvision</span></h3>
+          <div class="steps">
+            <div class="step"><i>1</i><span><b>SADP</b> على نفس الشبكة: اختار الجهاز، صدّر ملف <b>XML</b> وأرسله للدعم لإرجاع كود الاستعادة.</span></div>
+            <div class="step"><i>2</i><span>بعض الموديلات فيها زر <b>Reset</b> على البورد أو إعادة ضبط كاملة.</span></div>
+            <div class="step"><i>3</i><span>للكاميرات: إعادة الضبط من واجهة الكاميرا أو من الـ NVR نفسه لو الكاميرا مسجّلة عليه.</span></div>
+          </div>
+          <div class="card-foot"><a class="btn btn-outline" href="brands.html#hikvision">تفاصيل هيكفيجن</a></div>
+        </article>
+
+        <article class="card card--brand">
+          <h3>يونيفيو <span class="abbr">UNV</span></h3>
+          <div class="steps">
+            <div class="step"><i>1</i><span>كود استعادة الباسورد بيتحسب من <b>تاريخ الجهاز</b> وسيريال النموذج عن طريق أداة الدعم.</span></div>
+            <div class="step"><i>2</i><span>زر <b>Reset</b> على البورد في معظم موديلات الكاميرات، وبيرجّع الجهاز لحالة المصنع.</span></div>
+            <div class="step"><i>3</i><span>ملفات الفلاش لنفس الموديل بتستخدم لما الجهاز يرفض الإقلاع أو يطلب باسورد بعد فشل التحديث.</span></div>
+          </div>
+          <div class="card-foot"><a class="btn btn-outline" href="brands.html#unv">تفاصيل يونيفيو</a></div>
+        </article>
+
+        <article class="card card--brand">
+          <h3>TVT <span class="abbr">TVT</span></h3>
+          <div class="steps">
+            <div class="step"><i>1</i><span>كود الاستعادة بيظهر على شاشة الدخول أو من أداة البحث على الشبكة، وبيتحوّل لكود تفعيل بتاريخ اليوم.</span></div>
+            <div class="step"><i>2</i><span>إعادة ضبط من داخل قائمة النظام لو لسه فيه حساب مدير بديل.</span></div>
+            <div class="step"><i>3</i><span>لو الشاشة واقفة على شعار الشركة: ملف <b>Flash</b> من نفس الموديل هو الحل.</span></div>
+          </div>
+          <div class="card-foot"><a class="btn btn-outline" href="brands.html#tvt">تفاصيل TVT</a></div>
+        </article>
+
+        <article class="card card--brand">
+          <h3> هاي لوك <span class="abbr">HiLook</span></h3>
+          <div class="steps">
+            <div class="step"><i>1</i><span>الماركة الاقتصادية من هيكفيجن — نفس منطق الاستعادة تقريبًا.</span></div>
+            <div class="step"><i>2</i><span>زر <b>Reset</b> على البورد في موديلات كثيرة.</span></div>
+            <div class="step"><i>3</i><span>ملفات الفلاش للـ HiLook بنفس رقم الموديل بالظبط.</span></div>
+          </div>
+          <div class="card-foot"><a class="btn btn-outline" href="brands.html#hilook">تفاصيل هاي لوك</a></div>
+        </article>
+
+        <article class="card card--brand">
+          <h3>كاميرات منزلية سحابية <span class="abbr">EZVIZ / IMOU</span></h3>
+          <div class="steps">
+            <div class="step"><i>1</i><span>زر <b>Reset</b> على جسم الكاميرا تحت غطاء مطاطي: اضغطه 10 ثواني وأضف الكاميرا من جديد في التطبيق.</span></div>
+            <div class="step"><i>2</i><span>لازم تشيل الكاميرا من الحساب القديم لو مربوطة بحساب تاني.</span></div>
+            <div class="step"><i>3</i><span>مشاكل الفيرموير بتتحل بتحديث من التطبيق، ومش محتاجة فلاش عادة.</span></div>
+          </div>
+          <div class="card-foot"><a class="btn btn-outline" href="brands.html#cloud">تفاصيل الكاميرات المنزلية</a></div>
+        </article>
+      </div>
+
+      <div class="brand-index">
+        <a href="brands.html#samsung">سامسونج / هانوا</a>
+        <a href="brands.html#vivotek">فيفوتيك</a>
+        <a href="brands.html#geovision">جيوفيجن</a>
+        <a href="brands.html#reolink">ريلينك</a>
+        <a href="brands.html#kbvision">كي بي فيجن</a>
+        <a href="brands.html#provision">بروفيجن</a>
+        <a href="brands.html#pelco">بيليكو</a>
+        <a href="brands.html#honeywell">هانيويل</a>
+        <a href="brands.html#xm">إكس إم</a>
+        <a href="brands.html#routers">راوترات الإنترنت</a>
+        <a href="brands.html#flashes">الفلاشات والفريم وير</a>
+        <a href="brands.html#other">ماركات أخرى</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">خدماتنا</div>
+        <h2>كل ما يخص الكهرباء وأنظمة المراقبة</h2>
+        <p>نغطّي التمديدات الكهربائية ولوحات التوزيع، وتركيب وبرمجة كاميرات المراقبة، واستعادة الدخول لأجهزة الكاميرات والمسجلات.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card svc">
+          <img src="assets/svc-programming.jpg" alt="فك باسورد أجهزة الكاميرات والمسجلات" loading="lazy">
+          <div class="svc-body">
+            <h3>فك باسورد أجهزة الكاميرات والمسجلات</h3>
+            <p>جهاز توقف عن العمل لأن الباسورد مفقود أو الشركة المُركِّبة لم تسلّم بيانات الدخول؟ بنستعيد الدخول لكل الماركات، وبنعيد ضبط الحساب بدون فقدان التسجيلات الموجودة على القرص، ونسلّمك بيانات دخول جديدة واضحة. ولو الحل محتاج ملف Flash، بنجيب الملف المطابق للموديل ونشرح طريقة كتابته.</p>
+            <ul>
+              <li>فك باسورد لجميع الماركات</li>
+              <li>الحفاظ على التسجيلات الموجودة على القرص</li>
+              <li>ملفات Flash مطابقة للموديل عند الحاجة</li>
+              <li>تسليم بيانات دخول جديدة ومنظّمة</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card svc">
+          <img src="assets/svc-cameras.jpg" alt="تركيب وبرمجة كاميرات المراقبة" loading="lazy">
+          <div class="svc-body">
+            <h3>تركيب وبرمجة كاميرات المراقبة</h3>
+            <p>بنركّب كاميرات المراقبة بحيث تغطي المداخل والممرات ونقاط النقد بدون زوايا ميتة، ونضبط المسجّل على تسجيل مناسب للمساحة، ثم نبرمجه ونربطه بتطبيق الجوال حتى تشاهد المكان من أي مكان. نتعامل مع الأنظمة السلكية واللاسلكية ومع مختلف الماركات.</p>
+            <ul>
+              <li>تركيب كاميرات داخلية وخارجية</li>
+              <li>ضبط المسجّل ومدد التسجيل</li>
+              <li>ربط النظام بالجوال والمتابعة عن بُعد</li>
+              <li>برمجة الأجهزة وإعادة ضبط الإعدادات</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card svc">
+          <img src="assets/svc-electrical.jpg" alt="تمديدات كهربائية" loading="lazy">
+          <div class="svc-body">
+            <h3>تمديدات كهربائية</h3>
+            <p>تمديدات الكهرباء من أول لحظة تحتاج تخطيط سليم: حساب الأحمال، تقسيم الدوائر، اختيار مقاسات الكابل، وتنظيم المسارات بحيث يبقى كل شيء واضح وقابل للصيانة بعد سنوات. ننفّذ التمديدات للشقق والفلل والمحلات والمنشآت الصغيرة، ونسلّم لوحة موزّعة ومُعلّمة بأسماء الدوائر.</p>
+            <ul>
+              <li>تمديدات شقق وفلل ومحلات</li>
+              <li>لوحات توزيع وتقسيم دوائر</li>
+              <li>مسارات كابلات ومواسير منظّمة</li>
+              <li>صيانة وإصلاح أعطال الكهرباء</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card svc">
+          <img src="assets/about.jpg" alt="دعم فني متخصص" loading="lazy">
+          <div class="svc-body">
+            <h3>دعم فني وملفات فلاش</h3>
+            <p>مكتبة ملفات Flash Dump يرفعها الفنيون والأعضاء بعد مراجعة الإدارة لكل موديل، ومنتدى فني سؤال وجواب مع ردود من فريق الدعم. الإدارة مشتركة بين م/ محمود درويش و م/ صابر فتحي، وبنرد على المواضيع الجديدة بصفة يومية.</p>
+            <ul>
+              <li>مكتبة ملفات لكل موديل</li>
+              <li>منتدى فني مفتوح للمساعدة</li>
+              <li>شرح طريقة استخدام الملف بدون أخطاء</li>
+              <li>دعم على واتساب طوال أيام العمل</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">إزاي بنشتغل</div>
+        <h2>من تشخيص الجهاز لحد تسليم بيانات الدخول</h2>
+      </div>
+      <div class="flow">
+        <article class="card">
+          <h3>تشخيص الجهاز</h3>
+          <p>بنحدد الماركة والموديل ونسخة الفيرموير، ونجرب أسهل حل الأول.</p>
+        </article>
+        <article class="card">
+          <h3>حل خطوة بخطوة</h3>
+          <p>إعادة ضبط، أو كود استعادة، أو ملف Flash مطابق — بالترتيب الصح.</p>
+        </article>
+        <article class="card">
+          <h3>تسليم واضح</h3>
+          <p>بيانات دخول جديدة، وشرح اللي اتعمل، ونصيحة تحمي الجهاز بعد كده.</p>
+        </article>
+      </div>
+
+      <div class="notice" style="margin-top:1.6rem">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#c99a1c" aria-hidden="true" style="flex:0 0 auto;margin-top:.25rem"><path d="M12 2 1 21h22L12 2zm0 5.5c.7 0 1.2.6 1.1 1.3l-.4 5.4a.7.7 0 0 1-1.4 0L10.9 8.8c-.1-.7.4-1.3 1.1-1.3zm0 9.4a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+        <p><b>خصوصية الأعضاء:</b> بيانات الأجهزة اللي بتبعتلنا بتُستخدم في الرد على سؤالك بس، وممنوع رفع ملفات فيها بيانات عملاء أو تسجيلات على الموقع.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">صور من التنفيذ</div>
+        <h2>نماذج من أعمال التمديدات الكهربائية وأنظمة المراقبة</h2>
+      </div>
+      <div class="gallery">
+        <figure><img src="assets/work-1.jpg" alt="كاميرات مراقبة — مدخل فيلا" loading="lazy"><figcaption>كاميرات مراقبة — مدخل فيلا</figcaption></figure>
+        <figure><img src="assets/work-2.jpg" alt="نظام مراقبة — محل تجاري" loading="lazy"><figcaption>نظام مراقبة — محل تجاري</figcaption></figure>
+        <figure><img src="assets/work-3.jpg" alt="مسارات كابلات" loading="lazy"><figcaption>مسارات كابلات</figcaption></figure>
+        <figure><img src="assets/work-4.jpg" alt="منشأة صناعية" loading="lazy"><figcaption>منشأة صناعية</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>محتاج مساعدة في جهاز معيّن؟</h2>
+          <p>كلّم فريق الدعم الفني على الأرقام دي، أو ابعت صورة شاشة القفل والموديل ونرد عليك.</p>
+        </div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="https://wa.me/201065280600">واتساب م/ محمود درويش</a>
+          <a class="btn btn-outline" href="contact.html">كل الأرقام</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <img src="favicon.svg" alt="" width="40" height="40">
+        <p>دليل فك باسورد كاميرات المراقبة لكل الماركات، مكتبة ملفات Flash Dump، ودعم فني بيجمع خبرات الفنيين في مكان واحد.</p>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <a href="index.html">الرئيسية</a>
+        <a href="brands.html">الماركات</a>
+        <a href="services.html">الخدمات</a>
+        <a href="library.html">المكتبة</a>
+        <a href="contact.html">تواصل</a>
+      </div>
+      <div>
+        <h4>ماركات شائعة</h4>
+        <a href="brands.html#dahua">داهوا</a>
+        <a href="brands.html#hikvision">هيكفيجن</a>
+        <a href="brands.html#unv">يونيفيو</a>
+        <a href="brands.html#tvt">TVT</a>
+        <a href="brands.html#routers">راوترات</a>
+      </div>
+      <div>
+        <h4>الدعم الفني</h4>
+        <a href="https://wa.me/201065280600"><span class="mono">01065280600</span> — م/ محمود درويش</a>
+        <a href="https://wa.me/201113224741"><span class="mono">01113224741</span> — م/ صابر فتحي</a>
+        <a href="contact.html">السبت – الخميس · 9 صباحًا حتى 8 مساءً</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Reset Password DVR / NVR — جميع الحقوق محفوظة.</span>
+      <span>فك باسورد الأجهزة اللي تملكها أو تديرها.</span>
     </div>
   </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>الخدمات</h2>
-    <div class="cards">
-      <div class="card"><h3>استعادة كلمة المرور</h3><p>إعادة تعيين كلمة مرور الـ DVR أو الـ NVR وربط الكاميرات بحسابك.</p></div>
-      <div class="card"><h3>رفع ملفات Flash Dump</h3><p>يمكن لأعضاء الموقع رفع ملفات الـ Flash Dump الخاصة بجهازك عبر حسابك.</p></div>
-      <div class="card"><h3>متابعة الطلبات</h3><p>تابع حالة طلباتك ومحادثاتك مع فريق الدعم من لوحة الأعضاء.</p></div>
-      <div class="card"><h3>منتدى الأعضاء</h3><p>من.place لمشاركة الحلول والخبرات بين الأعضاء.</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>الدعم الفني</h2>
-    <ul class="list">
-      <li>م/ محمود درويش — واتساب <span class="phones">01065280600</span></li>
-      <li>واتساب — <span class="phones">01113224741</span></li>
-      <li>السبت – الخميس · 9 صباحًا حتى 8 مساءً</li>
-      <li>الرسائل من صفحة «تواصل معنا» بتوصل مباشرة لإدارة الموقع</li>
-    </ul>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">© 2026 Reset Password DVR / NVR — All rights reserved.</div>
 </footer>
+
+<a class="wa-float" href="https://wa.me/201065280600" aria-label="واتساب">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.6 4.1 2.3.9 2.7.8 3.2.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.1.2-1.2-.1-.2-.2-.2-.4-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+</a>
+
+<script>
+document.getElementById('burger').addEventListener('click',function(){document.getElementById('nav').classList.toggle('open')});
+</script>
 </body>
 </html>
